@@ -1,0 +1,80 @@
+.hero {
+  background: linear-gradient(135deg, #fff7ed 0%, #ffedd5 100%);
+  padding: 4rem 1.5rem;
+  border-radius: 16px;
+  margin-bottom: 2rem;
+}
+
+.hero-content {
+  max-width: 680px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.hero-badge {
+  display: inline-block;
+  background: #fed7aa;
+  color: #9a3412;
+  font-size: 0.85rem;
+  font-weight: 600;
+  padding: 0.35rem 0.75rem;
+  border-radius: 999px;
+  margin-bottom: 0.75rem;
+}
+
+.hero h1 {
+  font-size: clamp(2rem, 4vw, 3rem);
+  line-height: 1.15;
+  margin: 0 0 0.75rem;
+  color: #1c1917;
+}
+
+.hero p {
+  font-size: 1.05rem;
+  color: #57534e;
+  margin: 0 auto 1.5rem;
+  max-width: 540px;
+}
+
+.hero-search {
+  display: flex;
+  gap: 0.5rem;
+  max-width: 480px;
+  margin: 0 auto 1rem;
+}
+
+.hero-search input {
+  flex: 1;
+  padding: 0.75rem 1rem;
+  border: 1px solid #d6d3d1;
+  border-radius: 10px;
+  font-size: 1rem;
+}
+
+.btn-primary {
+  padding: 0.75rem 1.25rem;
+  border: none;
+  border-radius: 10px;
+  background: #ea580c;
+  color: #ffffff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-primary:hover {
+  background: #c2410c;
+}
+
+.btn-secondary {
+  padding: 0.6rem 1.1rem;
+  border: 1px solid #ea580c;
+  border-radius: 10px;
+  background: transparent;
+  color: #ea580c;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-secondary:hover {
+  background: #fff7ed;
+}
